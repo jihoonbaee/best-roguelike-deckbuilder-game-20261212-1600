@@ -1,0 +1,6 @@
+[
+  { "name": "01-combat.png", "query": "?demo=combat&seed=4821" },
+  { "name": "02-map.png", "query": "?demo=map&seed=4821" },
+  { "name": "03-reward.png", "query": "?demo=reward&seed=4821" },
+  { "name": "04-boss.png", "query": "?demo=boss&seed=4821" }
+]
